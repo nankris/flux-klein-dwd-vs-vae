@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "hardware": "Tesla T4 (15.64 GB)",
+  "dtype": "float16",
+  "resolution": "1024x1024",
+  "steps": 4,
+  "n_prompts": 30,
+  "wall_s": 1031.7,
+  "vram": {
+    "resolution": "1024x1024",
+    "text_encoder_peak_gb": 6.403,
+    "vae_resident_gb": 8.037,
+    "vae_peak_gb": 10.634,
+    "vae_activation_gb": 2.597,
+    "dwd_resident_gb": 7.899,
+    "dwd_peak_gb": 8.509,
+    "dwd_activation_gb": 0.61
+  },
+  "latency_ms": {
+    "text_encode_mean": 155.5497,
+    "decode_vae_mean": 833.5243,
+    "decode_vae_median": 832.5,
+    "decode_dwd_mean": 4.325,
+    "decode_dwd_median": 4.31,
+    "decode_speedup": 192.72,
+    "e2e_no_text_vae_mean": 9907.4357,
+    "e2e_no_text_dwd_mean": 9092.6947,
+    "e2e_no_text_speedup": 1.0896,
+    "e2e_total_vae_mean": 10062.9853,
+    "e2e_total_dwd_mean": 9248.2433,
+    "e2e_total_speedup": 1.0881
+  },
+  "quality_overall": {
+    "psnr_dwd_vs_vae": 26.0256,
+    "ssim_dwd_vs_vae": 0.864,
+    "lpips_vgg_dwd_vs_vae": 0.1418,
+    "lpips_alex_dwd_vs_vae": 0.0754,
+    "psnr_dwd_vs_hybrid": 26.3174,
+    "ssim_dwd_vs_hybrid": 0.8671,
+    "lpips_vgg_dwd_vs_hybrid": 0.1392,
+    "sharpness_ratio": 0.8975,
+    "clip_vae": 35.1259,
+    "clip_dwd": 35.32
+  },
+  "by_category": {
+    "portrait": {
+      "n": 10,
+      "psnr_dwd_vs_vae": 25.0968,
+      "ssim_dwd_vs_vae": 0.8565,
+      "lpips_vgg_dwd_vs_vae": 0.1596,
+      "psnr_dwd_vs_hybrid": 25.081,
+      "sharpness_ratio": 0.948,
+      "clip_vae": 34.4411,
+      "clip_dwd": 34.7408
+    },
+    "text": {
+      "n": 10,
+      "psnr_dwd_vs_vae": 28.5765,
+      "ssim_dwd_vs_vae": 0.9036,
+      "lpips_vgg_dwd_vs_vae": 0.0992,
+      "psnr_dwd_vs_hybrid": 29.4002,
+      "sharpness_ratio": 1.0363,
+      "clip_vae": 37.593,
+      "clip_dwd": 37.808,
+      "ocr_match_rate_vae": 0.1,
+      "ocr_match_rate_dwd": 0.2
+    },
+    "texture": {
+      "n": 10,
+      "psnr_dwd_vs_vae": 24.4035,
+      "ssim_dwd_vs_vae": 0.832,
+      "lpips_vgg_dwd_vs_vae": 0.1666,
+      "psnr_dwd_vs_hybrid": 24.4711,
+      "sharpness_ratio": 0.7082,
+      "clip_vae": 33.3437,
+      "clip_dwd": 33.4113
+    }
+  }
+}

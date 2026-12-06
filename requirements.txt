@@ -1,0 +1,11 @@
+# Install a suitable CUDA-enabled PyTorch build separately for the benchmark.
+matplotlib
+numpy
+pillow
+torch
+torchao>=0.15.0
+diffusers
+transformers
+lpips
+scikit-image
+pytesseract
